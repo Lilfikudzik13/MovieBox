@@ -21,9 +21,7 @@ export function filterByMinStars(movies, minStars) {
 }
 
 export function formatStars(rating) {
-  const value = Number(rating || 0)
-  if (!Number.isFinite(value) || value <= 0) return '—'
-  return `${value.toFixed(1)} ★`
+  return Number(rating).toFixed(1)
 }
 
 export function filterByType(movies, type) {

@@ -15,7 +15,7 @@ const genres = computed(() => getGenres(moviesData))
 const averageRating = computed(() => {
   if (!moviesData.length) return '0.0'
   const total = moviesData.reduce((sum, movie) => sum + Number(movie.rating || 0), 0)
-  return `${(total / moviesData.length).toFixed(1)} из 5`
+  return `${(total / moviesData.length).toFixed(1)} из 10`
 })
 
 const bestMovie = computed(() => sortByRating(moviesData)[0])
